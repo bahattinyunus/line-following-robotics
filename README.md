@@ -1,8 +1,5 @@
 # ⚡ Çizgi Takibi Elite: Otonom Robot Kontrol Sistemi ⚡
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ![Line Follower Hero Banner](file:///C:/Users/Bahattin%20Yunus/.gemini/antigravity/brain/ae90fa4c-b9e7-4a2c-b33d-28b5d7003154/line_follower_hero_banner_1766497680545.png)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
